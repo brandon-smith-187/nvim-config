@@ -43,7 +43,7 @@ require("lazy").setup({
 	require("plugins.rainbow_delimeters"),
 	require("plugins.telescope"),
 	require("plugins.toggleterm"),
-	require("plugins.treesitter"),
+	-- require("plugins.treesitter"),
 	require("plugins.which-key"),
 
 	-- The following comments only work if you have downloaded the kickstart repo, not just copy pasted the

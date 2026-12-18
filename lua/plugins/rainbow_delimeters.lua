@@ -27,7 +27,7 @@ return {
 	},
 	main = "rainbow-delimiters.setup",
 	-- Optional dependencies
-	dependencies = {
-		"nvim-treesitter/nvim-treesitter",
-	},
+	-- dependencies = {
+	-- 	"nvim-treesitter/nvim-treesitter",
+	-- },
 }
