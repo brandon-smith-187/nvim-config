@@ -11,7 +11,14 @@ return {
 	},
 	lazy = false,
 	keys = {
-		{ "\\", ":Neotree toggle<CR>", desc = "NeoTree show", silent = true },
+		{ "\\", ":Neotree toggle position=float<CR>", desc = "NeoTree show", silent = true },
+		{
+			"]",
+			":Neotree toggle position=float source=git_status<CR>",
+			desc = "NeoTree show git tree",
+			silent = true,
+		},
+		{ "[", ":Neotree toggle position=float source=buffers<CR>", desc = "NeoTree show buffers", silent = true },
 	},
 	opts = {
 		filesystem = {

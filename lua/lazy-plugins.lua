@@ -31,6 +31,7 @@ require("lazy").setup({
 	require("plugins.golang"),
 	require("plugins.indent_line"),
 	require("plugins.onedark"),
+	require("plugins.venv-selector"),
 	-- require("plugins.kanagawa"),
 	require("plugins.lazydev"),
 	require("plugins.lint"),
